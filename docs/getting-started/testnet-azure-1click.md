@@ -60,7 +60,11 @@ Choose the image and click "Create" to start creating the Crypto.com chain testn
 
 ### Step 2-3. Connect to your instance
 
-Once the deployment is completed, you can connect to your instance via SSH. Afterwards, go to the `chain` directory, and you will find all the essential binaries for setting up your node:
+Once the deployment is completed, you can connect to your instance via SSH. 
+```
+$ ssh ubuntu@PUBLIC_IP
+```
+Afterwards, go to the `chain` directory, and you will find all the essential binaries for setting up your node:
 
 ```bash
 $ cd /chain/
